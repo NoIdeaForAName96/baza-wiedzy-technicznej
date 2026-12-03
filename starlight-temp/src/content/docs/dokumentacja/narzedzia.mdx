@@ -11,6 +11,10 @@ Tworzenie stron internetowych i aplikacji wymaga korzystania z różnych narzęd
 
 Pomagają one pisać kod, zarządzać projektem, wykrywać błędy, testować działanie aplikacji oraz publikować gotowe rozwiązania.
 
+:::note[Warto wiedzieć]
+Dobór narzędzi zależy od rodzaju projektu, wykorzystywanych technologii oraz potrzeb zespołu.
+:::
+
 ## 2. Edytory kodu
 
 Edytory kodu umożliwiają tworzenie i modyfikowanie plików projektu.
@@ -36,6 +40,10 @@ Najważniejsze funkcje:
 | Astro | Wsparcie dla plików Astro |
 | Markdown All in One | Praca z Markdown |
 
+:::tip[Przydatna wskazówka]
+Warto instalować tylko te rozszerzenia, których rzeczywiście potrzebujesz. Zbyt duża liczba dodatków może niepotrzebnie obciążać edytor.
+:::
+
 ## 3. Node.js i npm
 
 Node.js to środowisko uruchomieniowe umożliwiające wykonywanie JavaScript poza przeglądarką.
@@ -44,7 +52,7 @@ npm (Node Package Manager) służy do instalowania i zarządzania bibliotekami o
 
 Przykładowe polecenia:
 
-```bash
+```bash title="sprawdzanie-wersji.sh"
 node -v
 npm -v
 ```
@@ -53,15 +61,19 @@ Sprawdzają wersje zainstalowanych narzędzi.
 
 Instalowanie zależności projektu:
 
-```bash
+```bash title="instalowanie-zaleznosci.sh"
 npm install
 ```
 
 Uruchamianie projektu:
 
-```bash
+```bash title="uruchamianie-projektu.sh"
 npm run dev
 ```
+
+:::note[Warto wiedzieć]
+Polecenie `npm install` instaluje zależności zapisane w pliku `package.json`. Polecenie `npm run dev` uruchamia skrypt deweloperski zdefiniowany w tym pliku.
+:::
 
 ## 4. Git – kontrola wersji
 
@@ -79,6 +91,10 @@ Najważniejsze polecenia:
 | `git pull` | Pobieranie zmian z serwera |
 | `git log` | Wyświetlanie historii zmian |
 
+:::tip[Dobra praktyka]
+Przed wykonaniem `git commit` sprawdź poleceniem `git status`, jakie pliki zostały zmienione.
+:::
+
 ## 5. GitHub
 
 GitHub to platforma umożliwiająca przechowywanie repozytoriów Git w internecie.
@@ -90,6 +106,10 @@ Główne możliwości:
 - zgłaszanie błędów (Issues),
 - przeglądanie i łączenie zmian (Pull Requests),
 - automatyzacja zadań za pomocą GitHub Actions.
+
+:::note[Git a GitHub]
+Git jest systemem kontroli wersji, natomiast GitHub jest platformą internetową, która umożliwia przechowywanie repozytoriów Git i współpracę nad nimi.
+:::
 
 ## 6. Narzędzia przeglądarkowe
 
@@ -107,6 +127,10 @@ Najważniejsze zakładki:
 | Application | Analiza pamięci lokalnej i plików cookies |
 | Lighthouse | Audyt jakości strony internetowej |
 
+:::tip[Praktyczne zastosowanie]
+Jeśli element strony nie wyświetla się prawidłowo, zakładki Elements i Console mogą pomóc znaleźć przyczynę problemu.
+:::
+
 ## 7. Astro i Starlight
 
 Astro to framework służący do tworzenia szybkich stron internetowych.
@@ -123,6 +147,10 @@ Najważniejsze zalety:
 
 W tym projekcie Astro i Starlight są wykorzystywane do stworzenia bazy wiedzy technicznej.
 
+:::note[W kontekście projektu]
+Dokumentacja jest zapisywana w plikach Markdown i MDX, a Astro wraz ze Starlight przekształca je w stronę internetową.
+:::
+
 ## 8. Narzędzia do publikowania stron
 
 Po zakończeniu pracy nad projektem można opublikować go w internecie.
@@ -136,6 +164,10 @@ Po zakończeniu pracy nad projektem można opublikować go w internecie.
 
 Platformy hostingowe mogą automatycznie pobierać zmiany z repozytorium i ponownie budować stronę.
 
+:::tip[Automatyczne wdrażanie]
+Po połączeniu hostingu z repozytorium GitHub każda aktualizacja wybranej gałęzi może uruchomić nowy proces budowania i publikowania strony.
+:::
+
 ## 9. Testowanie i kontrola jakości
 
 Przed publikacją strony warto sprawdzić jej poprawność.
@@ -145,6 +177,10 @@ Przydatne narzędzia:
 - W3C Nu HTML Checker – sprawdzanie poprawności HTML.
 - DevTools – analiza błędów i działania strony.
 - Responsively App – sprawdzanie wyglądu strony na różnych rozmiarach ekranów.
+
+:::caution[Nie pomijaj testowania]
+Poprawne wyświetlanie strony na jednym komputerze nie oznacza, że będzie ona działać prawidłowo na telefonach i innych urządzeniach. Warto sprawdzić kilka rozmiarów ekranu.
+:::
 
 ## 10. Przykładowy proces pracy
 
