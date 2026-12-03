@@ -1,0 +1,129 @@
+---
+title: Protokół HTTP i HTTPS
+description: Jak działa komunikacja HTTP i HTTPS, metody żądań oraz kody odpowiedzi serwera.
+---
+
+# Protokół HTTP i HTTPS
+
+## 1. Czym jest HTTP?
+
+HTTP (Hypertext Transfer Protocol) to protokół komunikacyjny wykorzystywany do przesyłania danych pomiędzy klientem a serwerem.
+
+Jest podstawą działania stron internetowych i aplikacji webowych.
+
+## 2. Jak działa HTTP?
+
+Komunikacja HTTP odbywa się w modelu klient-serwer.
+
+1. Użytkownik wpisuje adres strony w przeglądarce.
+2. Przeglądarka wysyła żądanie HTTP.
+3. Serwer odbiera i przetwarza żądanie.
+4. Serwer wysyła odpowiedź.
+5. Przeglądarka wyświetla otrzymaną zawartość.
+
+## 3. HTTP a HTTPS
+
+HTTPS to bezpieczna wersja HTTP. Wykorzystuje szyfrowanie TLS, które chroni przesyłane dane przed odczytaniem lub modyfikacją przez osoby nieuprawnione.
+
+| Cecha | HTTP | HTTPS |
+|---|---|---|
+| Szyfrowanie | Brak | TLS |
+| Bezpieczeństwo | Niższe | Wyższe |
+| Certyfikat TLS | Nie jest wymagany | Wymagany |
+| Typowe zastosowanie | Niezabezpieczone połączenia | Współczesne strony internetowe |
+
+## 4. Metody HTTP
+
+Metody HTTP określają, jaką operację klient chce wykonać na serwerze.
+
+| Metoda | Zastosowanie |
+|---|---|
+| GET | Pobieranie danych |
+| POST | Wysyłanie danych |
+| PUT | Zastępowanie zasobu |
+| PATCH | Częściowa aktualizacja zasobu |
+| DELETE | Usuwanie zasobu |
+| HEAD | Pobieranie samych nagłówków odpowiedzi |
+
+## 5. Przykład żądania GET
+
+Przeglądarka może wysłać do serwera żądanie:
+
+```http
+GET /api/users HTTP/1.1
+Host: example.com
+Accept: application/json
+```
+
+Serwer może odpowiedzieć danymi w formacie JSON:
+
+```json
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Anna"
+    },
+    {
+      "id": 2,
+      "name": "Jan"
+    }
+  ]
+}
+```
+
+## 6. Kody statusu HTTP
+
+Każda odpowiedź HTTP zawiera kod statusu informujący o wyniku żądania.
+
+| Kod | Znaczenie |
+|---|---|
+| 200 | OK – żądanie zakończone powodzeniem |
+| 201 | Created – utworzono zasób |
+| 301 | Moved Permanently – trwałe przekierowanie |
+| 400 | Bad Request – nieprawidłowe żądanie |
+| 401 | Unauthorized – wymagane uwierzytelnienie |
+| 403 | Forbidden – dostęp zabroniony |
+| 404 | Not Found – nie znaleziono zasobu |
+| 500 | Internal Server Error – błąd serwera |
+
+## 7. Nagłówki HTTP
+
+Nagłówki HTTP przekazują dodatkowe informacje dotyczące żądania lub odpowiedzi.
+
+Przykłady:
+
+| Nagłówek | Zastosowanie |
+|---|---|
+| Content-Type | Określa format przesyłanych danych |
+| Authorization | Przekazuje dane uwierzytelniające |
+| Accept | Określa akceptowane formaty odpowiedzi |
+| Cache-Control | Określa zasady przechowywania pamięci podręcznej |
+| User-Agent | Informuje o kliencie wysyłającym żądanie |
+
+## 8. API a HTTP
+
+API pozwala różnym aplikacjom komunikować się ze sobą. Wiele współczesnych API wykorzystuje HTTP do przesyłania danych.
+
+Przykładowy adres API:
+
+```text
+https://example.com/api/products
+```
+
+Aplikacja może wysłać żądanie GET, aby pobrać listę produktów, lub POST, aby przesłać nowe dane.
+
+## 9. Dobre praktyki
+
+- Korzystaj z HTTPS.
+- Sprawdzaj kody statusu odpowiedzi.
+- Dobieraj odpowiednią metodę HTTP.
+- Nie przesyłaj poufnych danych w niezabezpieczonym połączeniu.
+- Waliduj dane otrzymywane od użytkowników.
+- Stosuj odpowiednie nagłówki HTTP.
+
+## 10. Podsumowanie
+
+HTTP jest podstawowym protokołem komunikacji w internecie. HTTPS rozszerza go o szyfrowanie TLS, zwiększając bezpieczeństwo przesyłanych informacji.
+
+Znajomość metod HTTP, nagłówków i kodów statusu jest niezbędna podczas tworzenia aplikacji internetowych i korzystania z API.

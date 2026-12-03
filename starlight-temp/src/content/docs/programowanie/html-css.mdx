@@ -1,0 +1,391 @@
+---
+title: HTML i CSS
+description: Podstawy tworzenia stron internetowych z wykorzystaniem HTML5 i CSS3.
+---
+
+# HTML i CSS
+
+## 1. Wprowadzenie
+
+HTML i CSS to podstawowe technologie wykorzystywane do tworzenia stron internetowych.
+
+HTML odpowiada za strukturę i zawartość strony, natomiast CSS odpowiada za jej wygląd oraz rozmieszczenie elementów.
+
+Obie technologie współpracują z JavaScript, który umożliwia dodawanie interaktywności.
+
+## 2. Czym jest HTML?
+
+HTML (HyperText Markup Language) to język znaczników służący do opisywania struktury dokumentów internetowych.
+
+Za pomocą HTML można tworzyć:
+- Nagłówki i akapity.
+- Listy i tabele.
+- Odnośniki.
+- Obrazy.
+- Formularze.
+- Sekcje strony internetowej.
+
+### Podstawowa struktura dokumentu
+
+Przykładowy dokument HTML powinien zawierać następujące elementy:
+
+```html title="index.html"
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moja strona</title>
+</head>
+<body>
+  <h1>Witaj na stronie!</h1>
+  <p>To jest przykładowy akapit.</p>
+</body>
+</html>
+```
+
+### Najważniejsze znaczniki HTML
+
+| Znacznik | Zastosowanie |
+|---|---|
+| `<h1>` | Nagłówek pierwszego poziomu |
+| `<p>` | Akapit tekstu |
+| `<a>` | Odnośnik |
+| `<img>` | Obraz |
+| `<ul>` | Lista nieuporządkowana |
+| `<ol>` | Lista uporządkowana |
+| `<li>` | Element listy |
+| `<div>` | Kontener blokowy |
+| `<section>` | Sekcja dokumentu |
+| `<footer>` | Stopka strony |
+
+## 3. Semantyczny HTML
+
+Semantyczny HTML polega na używaniu znaczników zgodnie z ich znaczeniem.
+
+Przykładowe znaczniki semantyczne:
+
+- `header` – nagłówek strony lub sekcji.
+- `nav` – obszar nawigacji.
+- `main` – główna zawartość strony.
+- `article` – samodzielny artykuł.
+- `section` – tematyczna sekcja dokumentu.
+- `footer` – stopka.
+
+Przykład:
+
+```html title="semantyka.html"
+<header>
+  <h1>Portal techniczny</h1>
+</header>
+
+<nav>
+  <a href="/">Strona główna</a>
+  <a href="/kontakt">Kontakt</a>
+</nav>
+
+<main>
+  <article>
+    <h2>Nowości technologiczne</h2>
+    <p>Treść artykułu.</p>
+  </article>
+</main>
+
+<footer>
+  <p>Dokumentacja techniczna</p>
+</footer>
+```
+
+Stosowanie semantycznych znaczników poprawia czytelność kodu i ułatwia korzystanie ze strony osobom używającym technologii asystujących.
+
+## 4. Formularze HTML
+
+Formularze umożliwiają zbieranie danych wprowadzanych przez użytkowników.
+
+Przykład:
+
+```html title="formularz.html"
+<form>
+  <label for="imie">Imię:</label>
+  <input
+    type="text"
+    id="imie"
+    name="imie"
+    required
+  >
+
+  <label for="email">Adres e-mail:</label>
+  <input
+    type="email"
+    id="email"
+    name="email"
+    required
+  >
+
+  <button type="submit">Wyślij</button>
+</form>
+```
+
+Najpopularniejsze typy pól formularza:
+
+| Typ | Zastosowanie |
+|---|---|
+| `text` | Wprowadzanie tekstu |
+| `email` | Adres e-mail |
+| `password` | Hasło |
+| `number` | Wartość liczbowa |
+| `checkbox` | Pole wyboru |
+| `radio` | Wybór jednej opcji |
+| `submit` | Wysłanie formularza |
+
+## 5. Czym jest CSS?
+
+CSS (Cascading Style Sheets) to język arkuszy stylów służący do określania wyglądu dokumentów HTML.
+
+CSS umożliwia między innymi:
+- Zmianę kolorów.
+- Ustawianie czcionek.
+- Określanie odstępów.
+- Tworzenie układów strony.
+- Dodawanie animacji.
+- Dostosowywanie wyglądu do różnych ekranów.
+
+## 6. Sposoby dodawania CSS
+
+Istnieją trzy podstawowe sposoby dodawania stylów.
+
+### Styl wewnętrzny
+
+Style umieszczane są w znaczniku `<style>` wewnątrz dokumentu HTML.
+
+```html title="wewnetrzny.html"
+<style>
+  h1 {
+    color: blue;
+  }
+</style>
+```
+
+### Styl zewnętrzny
+
+Style znajdują się w osobnym pliku CSS.
+
+```html title="index.html"
+<link rel="stylesheet" href="style.css">
+```
+
+```css title="style.css"
+h1 {
+  color: blue;
+  font-size: 32px;
+}
+```
+
+### Styl liniowy
+
+Styl jest przypisany bezpośrednio do znacznika HTML.
+
+```html
+<p style="color: red;">Przykładowy tekst</p>
+```
+
+W większych projektach najczęściej zaleca się korzystanie z zewnętrznych arkuszy CSS.
+
+## 7. Selektory CSS
+
+Selektory określają, które elementy HTML mają zostać objęte stylami.
+
+| Selektor | Znaczenie |
+|---|---|
+| `p` | Wszystkie akapity |
+| `.klasa` | Elementy o określonej klasie |
+| `#identyfikator` | Element o określonym identyfikatorze |
+| `*` | Wszystkie elementy |
+| `h1, h2` | Nagłówki h1 i h2 |
+
+Przykład:
+
+```css title="style.css"
+p {
+  color: black;
+}
+
+.tekst {
+  font-size: 18px;
+}
+
+#naglowek {
+  color: darkblue;
+}
+```
+
+## 8. Model pudełkowy CSS
+
+Każdy element HTML można przedstawić jako prostokątny obszar.
+
+Model pudełkowy (Box Model) składa się z czterech podstawowych części:
+
+1. Content – zawartość elementu.
+2. Padding – odstęp wewnętrzny.
+3. Border – obramowanie.
+4. Margin – odstęp zewnętrzny.
+
+Przykład:
+
+```css title="style.css"
+.karta {
+  width: 300px;
+  padding: 20px;
+  border: 2px solid black;
+  margin: 15px;
+}
+```
+
+Warto stosować właściwość `box-sizing: border-box`, aby łatwiej kontrolować rozmiary elementów.
+
+```css
+* {
+  box-sizing: border-box;
+}
+```
+
+## 9. Flexbox
+
+Flexbox to mechanizm CSS służący do rozmieszczania elementów w jednym wymiarze – w wierszu lub kolumnie.
+
+Przykład:
+
+```html title="flexbox.html"
+<div class="kontener">
+  <div class="element">Element 1</div>
+  <div class="element">Element 2</div>
+  <div class="element">Element 3</div>
+</div>
+```
+
+```css title="style.css"
+.kontener {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.element {
+  padding: 20px;
+  background-color: lightblue;
+}
+```
+
+Najważniejsze właściwości Flexbox:
+
+| Właściwość | Działanie |
+|---|---|
+| `display: flex` | Włącza Flexbox |
+| `justify-content` | Rozmieszcza elementy na osi głównej |
+| `align-items` | Wyrównuje elementy na osi poprzecznej |
+| `flex-direction` | Określa kierunek układu |
+| `gap` | Ustawia odstępy między elementami |
+| `flex-wrap` | Pozwala przenosić elementy do kolejnych wierszy |
+
+## 10. CSS Grid
+
+CSS Grid to system układu strony oparty na siatce kolumn i wierszy.
+
+Przykład:
+
+```css title="style.css"
+.kontener {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.element {
+  padding: 20px;
+  background-color: lightgray;
+}
+```
+
+Grid jest szczególnie przydatny przy tworzeniu większych układów stron.
+
+## 11. Responsywność (RWD)
+
+RWD (Responsive Web Design) to technika projektowania stron, które dostosowują się do rozmiaru ekranu urządzenia.
+
+Do tworzenia responsywnych układów wykorzystuje się między innymi:
+- Elastyczne szerokości elementów.
+- Flexbox i CSS Grid.
+- Jednostki względne, np. `%`, `rem`, `vw`.
+- Media queries.
+
+Przykład:
+
+```css title="responsive.css"
+.kontener {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .kontener {
+    grid-template-columns: 1fr;
+  }
+}
+```
+
+W tym przykładzie na ekranach o szerokości do 768 pikseli elementy będą wyświetlane w jednej kolumnie.
+
+## 12. Dostępność stron internetowych
+
+Dostępność oznacza projektowanie stron w taki sposób, aby mogły z nich korzystać również osoby z różnymi potrzebami.
+
+Dobre praktyki obejmują:
+- Stosowanie semantycznych znaczników HTML.
+- Dodawanie opisów alternatywnych do obrazów.
+- Zapewnienie odpowiedniego kontrastu tekstu.
+- Umożliwienie obsługi strony klawiaturą.
+- Poprawne opisywanie pól formularzy.
+- Zachowanie logicznej struktury nagłówków.
+
+Przykład opisu alternatywnego obrazu:
+
+```html title="obraz.html"
+<img
+  src="komputer.jpg"
+  alt="Komputer przenośny na biurku"
+/>
+```
+
+## 13. Dobre praktyki
+
+Podczas tworzenia stron internetowych warto:
+
+- Używać semantycznego HTML.
+- Oddzielać strukturę od wyglądu.
+- Przechowywać style w zewnętrznych plikach CSS.
+- Stosować czytelne nazwy klas.
+- Unikać niepotrzebnego powtarzania kodu.
+- Testować stronę na różnych urządzeniach.
+- Dbać o dostępność i czytelność treści.
+- Sprawdzać poprawność kodu za pomocą walidatorów.
+
+## 14. Podsumowanie
+
+HTML i CSS stanowią podstawę tworzenia stron internetowych.
+
+HTML odpowiada za strukturę i treść dokumentu, a CSS za jego wygląd i układ.
+
+Najważniejsze zagadnienia:
+
+- Struktura dokumentu HTML.
+- Semantyczne znaczniki.
+- Formularze.
+- Selektory i właściwości CSS.
+- Model pudełkowy.
+- Flexbox i Grid.
+- Responsywność.
+- Dostępność stron internetowych.
+
+Znajomość HTML i CSS jest niezbędna do tworzenia nowoczesnych i dostępnych serwisów internetowych.

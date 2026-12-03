@@ -1,0 +1,142 @@
+---
+title: Git – kontrola wersji
+description: Podstawy systemu Git, zarządzanie zmianami i współpraca z repozytorium.
+---
+
+# Git – kontrola wersji
+
+## 1. Czym jest Git?
+
+Git to rozproszony system kontroli wersji, który umożliwia śledzenie zmian w plikach projektu. Jest szczególnie przydatny podczas tworzenia oprogramowania i pracy zespołowej.
+
+Dzięki Git można:
+- zapisywać kolejne wersje projektu,
+- sprawdzać historię zmian,
+- wracać do wcześniejszych wersji plików,
+- tworzyć niezależne gałęzie rozwoju,
+- współpracować z innymi programistami.
+
+## 2. Repozytorium
+
+Repozytorium to miejsce, w którym Git przechowuje historię zmian projektu.
+
+Wyróżniamy dwa podstawowe rodzaje repozytoriów:
+
+| Rodzaj | Opis |
+|---|---|
+| Lokalne | Znajduje się na komputerze użytkownika |
+| Zdalne | Jest przechowywane na serwerze, np. GitHub |
+
+## 3. Instalacja i konfiguracja
+
+Po zainstalowaniu Git warto ustawić nazwę użytkownika i adres e-mail.
+
+```bash
+git config --global user.name "Jan Kowalski"
+git config --global user.email "jan@example.com"
+```
+
+Konfigurację można sprawdzić poleceniem:
+
+```bash
+git config --list
+```
+
+## 4. Podstawowe polecenia
+
+| Polecenie | Zastosowanie |
+|---|---|
+| `git init` | Tworzy repozytorium |
+| `git status` | Pokazuje stan plików |
+| `git add .` | Dodaje zmiany do poczekalni |
+| `git commit -m "Opis"` | Zapisuje zmiany |
+| `git log` | Wyświetla historię commitów |
+| `git diff` | Pokazuje różnice w plikach |
+| `git pull` | Pobiera zmiany ze zdalnego repozytorium |
+| `git push` | Wysyła commity do repozytorium zdalnego |
+| `git clone` | Kopiuje zdalne repozytorium |
+
+## 5. Cykl zapisywania zmian
+
+Typowy proces pracy z Git składa się z trzech etapów:
+
+1. Modyfikacja plików projektu.
+2. Dodanie zmian do obszaru staging.
+3. Utworzenie commita.
+
+Przykład:
+
+```bash
+git status
+git add .
+git commit -m "Dodanie dokumentacji HTML i CSS"
+```
+
+Commit to zapis określonego zestawu zmian. Warto nadawać mu krótkie, konkretne komunikaty.
+
+## 6. Gałęzie (branches)
+
+Gałęzie pozwalają rozwijać różne funkcjonalności niezależnie od głównej wersji projektu.
+
+Najważniejsze polecenia:
+
+```bash
+# Wyświetlenie gałęzi
+git branch
+
+# Utworzenie nowej gałęzi
+git branch nowa-funkcja
+
+# Przejście na inną gałąź
+git switch nowa-funkcja
+
+# Utworzenie gałęzi i przejście na nią
+git switch -c nowa-funkcja
+```
+
+Po zakończeniu pracy zmiany można połączyć z główną gałęzią za pomocą `git merge`.
+
+## 7. Repozytorium GitHub
+
+GitHub to platforma umożliwiająca przechowywanie repozytoriów Git online.
+
+Przykładowe połączenie lokalnego repozytorium z GitHub:
+
+```bash
+git remote add origin https://github.com/uzytkownik/projekt.git
+git branch -M main
+git push -u origin main
+```
+
+Adres należy zastąpić adresem własnego repozytorium.
+
+## 8. Plik .gitignore
+
+Plik `.gitignore` określa, które pliki i katalogi nie powinny być dodawane do repozytorium.
+
+Przykład dla projektu Node.js i Astro:
+
+```gitignore
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+.DS_Store
+```
+
+Nie należy umieszczać w publicznym repozytorium haseł, tokenów ani kluczy API.
+
+## 9. Dobre praktyki
+
+- Twórz commity po zakończeniu logicznego etapu pracy.
+- Stosuj zrozumiałe komunikaty commitów.
+- Regularnie synchronizuj repozytorium.
+- Nie zapisuj poufnych danych w repozytorium.
+- Używaj gałęzi do rozwijania większych funkcjonalności.
+- Przed wysłaniem zmian sprawdzaj `git status`.
+
+## 10. Podsumowanie
+
+Git ułatwia zarządzanie kodem źródłowym, kontrolowanie historii projektu i współpracę między programistami. Znajomość podstawowych poleceń jest ważna w codziennej pracy nad projektami informatycznymi.

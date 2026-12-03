@@ -1,0 +1,294 @@
+
+---
+title: JavaScript
+description: Dokumentacja języka JavaScript, jego składni, funkcji i zastosowań w tworzeniu stron internetowych.
+---
+
+# JavaScript
+
+## 1. Czym jest JavaScript?
+
+JavaScript to język programowania wykorzystywany przede wszystkim do tworzenia interaktywnych stron internetowych.
+
+Umożliwia dodawanie funkcjonalności, takich jak:
+- Reagowanie na kliknięcia użytkownika.
+- Sprawdzanie formularzy.
+- Dynamiczna zmiana zawartości strony.
+- Animacje i efekty wizualne.
+- Pobieranie danych z serwerów.
+
+JavaScript może być uruchamiany w przeglądarce internetowej oraz poza nią, na przykład za pomocą środowiska Node.js.
+
+## 2. Gdzie używa się JavaScript?
+
+JavaScript znajduje zastosowanie w wielu obszarach informatyki.
+
+| Obszar | Zastosowanie |
+|---|---|
+| Strony internetowe | Interaktywne elementy stron |
+| Aplikacje webowe | Rozbudowane aplikacje przeglądarkowe |
+| Backend | Obsługa serwera za pomocą Node.js |
+| Gry | Tworzenie prostych gier przeglądarkowych |
+| Aplikacje mobilne | Tworzenie aplikacji z wykorzystaniem dodatkowych frameworków |
+
+## 3. Pierwszy program
+
+Najprostszym sposobem rozpoczęcia nauki JavaScript jest wyświetlenie komunikatu w konsoli.
+
+```js
+console.log("Witaj w świecie JavaScript!");
+```
+
+Funkcja `console.log()` wyświetla przekazane informacje w konsoli przeglądarki lub środowiska uruchomieniowego.
+
+## 4. Deklarowanie zmiennych
+
+W JavaScript można tworzyć zmienne za pomocą trzech słów kluczowych:
+
+- `let` – deklaruje zmienną, której wartość można zmieniać.
+- `const` – deklaruje zmienną, której nie można ponownie przypisać.
+- `var` – starszy sposób deklarowania zmiennych, rzadziej zalecany w nowym kodzie.
+
+Przykład:
+
+```js
+let miasto = "Warszawa";
+miasto = "Kraków";
+
+const jezyk = "JavaScript";
+
+console.log(miasto);
+console.log(jezyk);
+```
+
+## 5. Funkcje
+
+Funkcje pozwalają grupować instrukcje i wykorzystywać je wielokrotnie.
+
+Przykład zwykłej funkcji:
+
+```js
+function dodaj(a, b) {
+  return a + b;
+}
+
+console.log(dodaj(5, 3));
+```
+
+### Funkcje strzałkowe
+
+JavaScript umożliwia również zapisywanie funkcji za pomocą składni strzałkowej.
+
+```js
+const pomnoz = (a, b) => {
+  return a * b;
+};
+
+console.log(pomnoz(4, 5));
+```
+
+Funkcje strzałkowe są często wykorzystywane w nowoczesnych projektach JavaScript.
+
+## 6. Tablice
+
+Tablica to struktura danych pozwalająca przechowywać wiele wartości w jednej zmiennej.
+
+Przykład:
+
+```js
+const owoce = ["Jabłko", "Banan", "Gruszka"];
+
+console.log(owoce[0]);
+console.log(owoce[1]);
+```
+
+Indeksy tablic rozpoczynają się od zera.
+
+### Przydatne metody tablic
+
+| Metoda | Działanie |
+|---|---|
+| `push()` | Dodaje element na końcu |
+| `pop()` | Usuwa ostatni element |
+| `shift()` | Usuwa pierwszy element |
+| `unshift()` | Dodaje element na początku |
+| `includes()` | Sprawdza, czy element istnieje |
+| `map()` | Tworzy nową tablicę na podstawie elementów |
+
+Przykład:
+
+```js
+const liczby = [1, 2, 3];
+
+liczby.push(4);
+
+console.log(liczby);
+```
+
+## 7. Obiekty
+
+Obiekt pozwala przechowywać dane w postaci par klucz–wartość.
+
+Przykład:
+
+```js
+const uzytkownik = {
+  imie: "Jan",
+  wiek: 20,
+  miasto: "Gdańsk"
+};
+
+console.log(uzytkownik.imie);
+console.log(uzytkownik.wiek);
+```
+
+Obiekty są często wykorzystywane do opisywania użytkowników, produktów i innych elementów aplikacji.
+
+## 8. Manipulowanie stroną – DOM
+
+DOM (Document Object Model) to model dokumentu HTML, który umożliwia JavaScriptowi odczytywanie i zmienianie elementów strony.
+
+Przykład dokumentu HTML:
+
+```html
+<h1 id="naglowek">Stary tekst</h1>
+```
+
+Kod JavaScript:
+
+```js
+const naglowek = document.querySelector("#naglowek");
+
+naglowek.textContent = "Nowy tekst";
+```
+
+Dzięki DOM można dynamicznie zmieniać zawartość strony bez konieczności jej ponownego ładowania.
+
+## 9. Zdarzenia
+
+Zdarzenia pozwalają reagować na działania użytkownika, na przykład kliknięcia przycisków.
+
+Przykład HTML:
+
+```html
+<button id="przycisk">Kliknij mnie</button>
+<p id="wynik"></p>
+```
+
+Przykład JavaScript:
+
+```js
+const przycisk = document.querySelector("#przycisk");
+const wynik = document.querySelector("#wynik");
+
+przycisk.addEventListener("click", () => {
+  wynik.textContent = "Przycisk został kliknięty!";
+});
+```
+
+Metoda `addEventListener()` umożliwia przypisanie funkcji wykonywanej po wystąpieniu określonego zdarzenia.
+
+## 10. Obsługa błędów
+
+Podczas wykonywania programu mogą pojawić się błędy.
+
+JavaScript umożliwia ich obsługę za pomocą konstrukcji `try...catch`.
+
+Przykład:
+
+```js
+try {
+  let wynik = nieznanaFunkcja();
+  console.log(wynik);
+} catch (blad) {
+  console.log("Wystąpił błąd:", blad.message);
+}
+```
+
+Dzięki temu program może odpowiednio zareagować na niektóre błędy zamiast nieoczekiwanie przerywać działanie.
+
+## 11. Programowanie asynchroniczne
+
+Programowanie asynchroniczne umożliwia wykonywanie operacji, które mogą wymagać czasu, bez blokowania dalszego działania programu.
+
+Przykładem jest pobieranie danych z serwera.
+
+### Promise
+
+Promise reprezentuje wynik operacji asynchronicznej, który może być dostępny w przyszłości.
+
+### async i await
+
+Słowa kluczowe `async` oraz `await` ułatwiają pisanie kodu asynchronicznego.
+
+Przykład:
+
+```js
+async function pobierzDane() {
+  const odpowiedz = await fetch(
+    "https://jsonplaceholder.typicode.com/posts/1"
+  );
+
+  const dane = await odpowiedz.json();
+
+  console.log(dane);
+}
+
+pobierzDane();
+```
+
+W przykładzie wykorzystano publiczne API demonstracyjne.
+
+## 12. Moduły JavaScript
+
+Moduły pozwalają dzielić kod na mniejsze pliki i wykorzystywać go w różnych częściach projektu.
+
+Przykład eksportowania funkcji:
+
+```js
+// matematyka.js
+
+export function dodaj(a, b) {
+  return a + b;
+}
+```
+
+Przykład importowania:
+
+```js
+// main.js
+
+import { dodaj } from "./matematyka.js";
+
+console.log(dodaj(10, 5));
+```
+
+Moduły poprawiają organizację kodu i ułatwiają rozwijanie większych aplikacji.
+
+## 13. Dobre praktyki
+
+Podczas pisania kodu JavaScript warto przestrzegać kilku zasad:
+
+- Stosuj czytelne nazwy zmiennych i funkcji.
+- Używaj `const`, gdy nie planujesz ponownego przypisania zmiennej.
+- Dziel kod na mniejsze funkcje.
+- Unikaj niepotrzebnego powtarzania instrukcji.
+- Dodawaj komentarze, gdy pomagają zrozumieć kod.
+- Obsługuj możliwe błędy.
+- Dbaj o jednolite formatowanie kodu.
+
+## 14. Podsumowanie
+
+JavaScript jest jednym z najważniejszych języków wykorzystywanych w tworzeniu nowoczesnych aplikacji internetowych.
+
+Najważniejsze zagadnienia opisane w tym artykule:
+
+- Zmienne i funkcje.
+- Tablice i obiekty.
+- Manipulowanie dokumentem DOM.
+- Obsługa zdarzeń.
+- Obsługa błędów.
+- Programowanie asynchroniczne.
+- Moduły i organizacja kodu.
+
+Znajomość tych zagadnień pozwala rozpocząć tworzenie bardziej zaawansowanych aplikacji internetowych.

@@ -1,0 +1,129 @@
+---
+title: Podstawy sieci komputerowych
+description: Wprowadzenie do sieci komputerowych, ich rodzajów, urządzeń i modeli komunikacji.
+---
+
+# Podstawy sieci komputerowych
+
+## 1. Czym jest sieć komputerowa?
+
+Sieć komputerowa to zbiór urządzeń połączonych ze sobą w celu wymiany danych i współdzielenia zasobów.
+
+Dzięki sieciom użytkownicy mogą:
+- przesyłać pliki,
+- korzystać z internetu,
+- komunikować się ze sobą,
+- współdzielić drukarki i inne urządzenia,
+- korzystać z usług dostępnych na serwerach.
+
+## 2. Rodzaje sieci komputerowych
+
+Sieci można podzielić ze względu na ich zasięg.
+
+| Rodzaj | Nazwa | Charakterystyka |
+|---|---|---|
+| PAN | Personal Area Network | Sieć osobista, np. Bluetooth |
+| LAN | Local Area Network | Sieć lokalna, np. w domu lub szkole |
+| MAN | Metropolitan Area Network | Sieć obejmująca obszar miasta |
+| WAN | Wide Area Network | Sieć rozległa, obejmująca duże obszary geograficzne |
+
+Internet jest największym przykładem sieci WAN.
+
+## 3. Podstawowe urządzenia sieciowe
+
+<aside>
+Urządzenia sieciowe odpowiadają za łączenie komputerów, przesyłanie danych i kierowanie ruchem sieciowym.
+</aside>
+
+### Router
+
+Router łączy różne sieci i przekazuje pakiety danych pomiędzy nimi. W domu najczęściej umożliwia połączenie sieci lokalnej z internetem.
+
+### Switch
+
+Switch, czyli przełącznik, łączy urządzenia w sieci lokalnej i przekazuje dane do odpowiednich urządzeń.
+
+### Modem
+
+Modem umożliwia komunikację z siecią dostawcy internetu, dostosowując sygnał do wykorzystywanej technologii transmisji.
+
+### Punkt dostępowy (Access Point)
+
+Punkt dostępowy umożliwia urządzeniom bezprzewodowym łączenie się z siecią Wi-Fi.
+
+## 4. Adres IP
+
+Adres IP to adres logiczny przypisywany urządzeniu w sieci. Umożliwia identyfikację urządzenia i dostarczanie do niego danych.
+
+Wyróżniamy dwie główne wersje:
+
+| Wersja | Przykład | Charakterystyka |
+|---|---|---|
+| IPv4 | `192.168.1.10` | Adres 32-bitowy |
+| IPv6 | `2001:db8::1` | Adres 128-bitowy |
+
+Adres IPv4 składa się z czterech liczb oddzielonych kropkami. Każda z nich ma wartość od 0 do 255.
+
+## 5. Adres MAC
+
+Adres MAC to identyfikator przypisany interfejsowi sieciowemu. Zwykle jest przedstawiany jako sześć par znaków szesnastkowych.
+
+Przykład:
+
+```text
+00:1A:2B:3C:4D:5E
+```
+
+Adres MAC jest wykorzystywany między innymi w komunikacji w sieciach lokalnych.
+
+## 6. Model klient-serwer
+
+Model klient-serwer to sposób organizacji komunikacji, w którym klient wysyła żądania, a serwer udostępnia odpowiednie usługi lub dane.
+
+Przykład działania:
+1. Użytkownik otwiera stronę internetową.
+2. Przeglądarka wysyła żądanie do serwera.
+3. Serwer przetwarza żądanie.
+4. Serwer odsyła odpowiedź.
+5. Przeglądarka wyświetla stronę.
+
+## 7. Model OSI
+
+Model OSI opisuje komunikację sieciową za pomocą siedmiu warstw.
+
+| Numer | Warstwa | Główna funkcja |
+|---|---|---|
+| 7 | Aplikacji | Usługi sieciowe dla aplikacji |
+| 6 | Prezentacji | Reprezentacja i formatowanie danych |
+| 5 | Sesji | Zarządzanie sesjami |
+| 4 | Transportowa | Komunikacja między procesami |
+| 3 | Sieciowa | Adresowanie i routing |
+| 2 | Łącza danych | Przesyłanie ramek |
+| 1 | Fizyczna | Przesyłanie bitów |
+
+Model OSI pomaga zrozumieć, jak poszczególne elementy komunikacji sieciowej współpracują ze sobą.
+
+## 8. DNS – system nazw domenowych
+
+DNS (Domain Name System) tłumaczy nazwy domenowe na adresy IP.
+
+Przykładowo użytkownik wpisuje nazwę domeny w przeglądarce, a system DNS pomaga ustalić adres serwera, z którym należy się połączyć.
+
+Dzięki temu nie trzeba zapamiętywać adresów IP stron internetowych.
+
+## 9. Podstawowe pojęcia
+
+| Pojęcie | Znaczenie |
+|---|---|
+| Pakiet | Jednostka danych przesyłana w sieci |
+| Protokół | Zbiór zasad komunikacji |
+| Port | Numer identyfikujący usługę lub proces |
+| Bandwidth | Przepustowość łącza |
+| Latency | Opóźnienie transmisji |
+| Firewall | Zapora sieciowa kontrolująca ruch |
+
+## 10. Podsumowanie
+
+Sieci komputerowe umożliwiają komunikację i wymianę danych pomiędzy urządzeniami. Ich działanie opiera się na adresowaniu, protokołach, urządzeniach sieciowych i określonych modelach komunikacji.
+
+Zrozumienie podstaw sieci jest niezbędne do nauki administracji systemami, programowania aplikacji internetowych i cyberbezpieczeństwa.

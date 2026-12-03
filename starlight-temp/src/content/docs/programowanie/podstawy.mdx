@@ -1,0 +1,207 @@
+---
+title: Podstawy programowania
+description: Wprowadzenie do programowania, zmiennych, typów danych, instrukcji warunkowych i pętli.
+---
+
+# Podstawy programowania
+
+## 1. Czym jest programowanie?
+
+Programowanie to proces tworzenia instrukcji, które komputer wykonuje w celu rozwiązania określonego problemu lub realizacji zadania.
+
+Instrukcje zapisuje się za pomocą języków programowania, takich jak JavaScript, Python, Java czy C++.
+
+### Zastosowania programowania
+
+- Tworzenie stron internetowych.
+- Projektowanie aplikacji mobilnych.
+- Tworzenie gier komputerowych.
+- Automatyzacja powtarzalnych zadań.
+- Przetwarzanie i analiza danych.
+
+## 2. Czym jest algorytm?
+
+Algorytm to uporządkowany zestaw kroków prowadzących do rozwiązania problemu.
+
+Przykład algorytmu przygotowania herbaty:
+
+1. Przygotuj kubek.
+2. Zagotuj wodę.
+3. Włóż torebkę herbaty do kubka.
+4. Zalej ją gorącą wodą.
+5. Odczekaj kilka minut.
+6. Wyjmij torebkę.
+
+Algorytmy są podstawą działania programów komputerowych.
+
+## 3. Zmienne
+
+Zmienna to miejsce w pamięci programu, w którym można przechowywać dane.
+
+W JavaScript zmienne można deklarować za pomocą słów kluczowych `let` i `const`.
+
+Przykład:
+
+```js
+let imie = "Jan";
+let wiek = 18;
+
+const jezyk = "JavaScript";
+
+console.log(imie);
+console.log(wiek);
+console.log(jezyk);
+```
+
+**Różnica między let i const:**
+
+- `let` – pozwala zmienić wartość zmiennej.
+- `const` – nie pozwala przypisać zmiennej nowej wartości.
+
+## 4. Typy danych
+
+Typ danych określa rodzaj informacji przechowywanej w zmiennej.
+
+| Typ danych | Opis | Przykład |
+|---|---|---|
+| String | Tekst | `"Witaj"` |
+| Number | Liczba | `25` |
+| Boolean | Wartość logiczna | `true` |
+| Undefined | Brak przypisanej wartości | `undefined` |
+| Null | Celowy brak wartości | `null` |
+
+Przykład:
+
+```js
+let nazwa = "Komputer";
+let cena = 2500;
+let dostepny = true;
+let wynik;
+let dane = null;
+```
+
+## 5. Operatory
+
+Operatory pozwalają wykonywać działania na danych.
+
+### Operatory matematyczne
+
+| Operator | Znaczenie | Przykład |
+|---|---|---|
+| `+` | Dodawanie | `5 + 3` |
+| `-` | Odejmowanie | `5 - 3` |
+| `*` | Mnożenie | `5 * 3` |
+| `/` | Dzielenie | `6 / 2` |
+| `%` | Reszta z dzielenia | `5 % 2` |
+
+Przykład:
+
+```js
+let a = 10;
+let b = 5;
+
+console.log(a + b);
+console.log(a - b);
+console.log(a * b);
+console.log(a / b);
+```
+
+## 6. Instrukcje warunkowe
+
+Instrukcje warunkowe pozwalają wykonywać różne fragmenty kodu w zależności od spełnienia określonego warunku.
+
+W JavaScript wykorzystuje się między innymi `if`, `else if` oraz `else`.
+
+Przykład:
+
+```js
+let temperatura = 25;
+
+if (temperatura > 30) {
+  console.log("Jest gorąco");
+} else if (temperatura >= 20) {
+  console.log("Temperatura jest przyjemna");
+} else {
+  console.log("Jest chłodno");
+}
+```
+
+Program sprawdza warunki po kolei i wykonuje odpowiedni fragment kodu.
+
+## 7. Pętle
+
+Pętle umożliwiają wielokrotne wykonywanie tych samych instrukcji.
+
+### Pętla for
+
+Pętla `for` jest przydatna, gdy znamy liczbę powtórzeń.
+
+```js
+for (let i = 1; i <= 5; i++) {
+  console.log("Powtórzenie numer " + i);
+}
+```
+
+### Pętla while
+
+Pętla `while` wykonuje instrukcje tak długo, jak długo warunek jest prawdziwy.
+
+```js
+let licznik = 1;
+
+while (licznik <= 5) {
+  console.log(licznik);
+  licznik++;
+}
+```
+
+## 8. Funkcje
+
+Funkcja to wydzielony fragment kodu, który można wielokrotnie wykorzystywać.
+
+Przykład:
+
+```js
+function przywitaj(imie) {
+  return "Cześć, " + imie + "!";
+}
+
+let wynik = przywitaj("Jan");
+
+console.log(wynik);
+```
+
+Funkcje pomagają uporządkować kod i uniknąć powtarzania tych samych instrukcji.
+
+## 9. Komentarze w kodzie
+
+Komentarze to tekst umieszczany w kodzie, który nie jest wykonywany przez program.
+
+W JavaScript komentarz jednoliniowy rozpoczyna się od `//`, a wieloliniowy zapisuje się między `/*` i `*/`.
+
+```js
+// To jest komentarz jednoliniowy
+
+/*
+To jest komentarz
+wieloliniowy
+*/
+
+console.log("Witaj!");
+```
+
+Komentarze pomagają wyjaśniać działanie programu.
+
+## 10. Podsumowanie
+
+Podstawy programowania obejmują wiele ważnych zagadnień:
+
+- Algorytmy opisują kolejne kroki rozwiązania problemu.
+- Zmienne przechowują dane.
+- Typy danych określają rodzaj informacji.
+- Operatory umożliwiają wykonywanie działań.
+- Instrukcje warunkowe pozwalają podejmować decyzje.
+- Pętle umożliwiają powtarzanie instrukcji.
+- Funkcje pozwalają organizować i ponownie wykorzystywać kod.
+
+Znajomość tych elementów stanowi fundament nauki języków programowania.

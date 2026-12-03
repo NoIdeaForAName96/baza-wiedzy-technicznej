@@ -1,0 +1,164 @@
+---
+title: Narzędzia programistyczne
+description: Przegląd narzędzi wykorzystywanych podczas tworzenia, testowania i publikowania stron internetowych.
+---
+
+# Narzędzia programistyczne
+
+## 1. Wprowadzenie
+
+Tworzenie stron internetowych i aplikacji wymaga korzystania z różnych narzędzi programistycznych.
+
+Pomagają one pisać kod, zarządzać projektem, wykrywać błędy, testować działanie aplikacji oraz publikować gotowe rozwiązania.
+
+## 2. Edytory kodu
+
+Edytory kodu umożliwiają tworzenie i modyfikowanie plików projektu.
+
+### Visual Studio Code
+
+Visual Studio Code to popularny, bezpłatny edytor kodu rozwijany przez Microsoft.
+
+Najważniejsze funkcje:
+- podświetlanie składni,
+- automatyczne uzupełnianie kodu,
+- terminal zintegrowany z edytorem,
+- obsługa systemu Git,
+- rozszerzenia zwiększające możliwości edytora.
+
+### Przykładowe rozszerzenia
+
+| Rozszerzenie | Zastosowanie |
+|---|---|
+| Prettier | Formatowanie kodu |
+| ESLint | Wykrywanie problemów w JavaScript |
+| GitLens | Rozszerzona obsługa Git |
+| Astro | Wsparcie dla plików Astro |
+| Markdown All in One | Praca z Markdown |
+
+## 3. Node.js i npm
+
+Node.js to środowisko uruchomieniowe umożliwiające wykonywanie JavaScript poza przeglądarką.
+
+npm (Node Package Manager) służy do instalowania i zarządzania bibliotekami oraz zależnościami projektu.
+
+Przykładowe polecenia:
+
+```bash
+node -v
+npm -v
+```
+
+Sprawdzają wersje zainstalowanych narzędzi.
+
+Instalowanie zależności projektu:
+
+```bash
+npm install
+```
+
+Uruchamianie projektu:
+
+```bash
+npm run dev
+```
+
+## 4. Git – kontrola wersji
+
+Git to rozproszony system kontroli wersji. Umożliwia śledzenie zmian w plikach i powracanie do wcześniejszych wersji projektu.
+
+Najważniejsze polecenia:
+
+| Polecenie | Zastosowanie |
+|---|---|
+| `git init` | Tworzenie repozytorium |
+| `git status` | Sprawdzanie stanu plików |
+| `git add .` | Dodawanie zmian do poczekalni |
+| `git commit -m "opis"` | Zapisywanie zmian |
+| `git push` | Wysyłanie zmian na serwer |
+| `git pull` | Pobieranie zmian z serwera |
+| `git log` | Wyświetlanie historii zmian |
+
+## 5. GitHub
+
+GitHub to platforma umożliwiająca przechowywanie repozytoriów Git w internecie.
+
+Główne możliwości:
+- przechowywanie kodu źródłowego,
+- współpraca wielu programistów,
+- przeglądanie historii zmian,
+- zgłaszanie błędów (Issues),
+- przeglądanie i łączenie zmian (Pull Requests),
+- automatyzacja zadań za pomocą GitHub Actions.
+
+## 6. Narzędzia przeglądarkowe
+
+Przeglądarki internetowe oferują narzędzia dla programistów, nazywane Developer Tools.
+
+Można je otworzyć najczęściej za pomocą klawisza F12.
+
+Najważniejsze zakładki:
+
+| Zakładka | Zastosowanie |
+|---|---|
+| Elements | Analiza struktury HTML i stylów CSS |
+| Console | Wyświetlanie komunikatów i błędów |
+| Network | Analiza żądań sieciowych |
+| Application | Analiza pamięci lokalnej i plików cookies |
+| Lighthouse | Audyt jakości strony internetowej |
+
+## 7. Astro i Starlight
+
+Astro to framework służący do tworzenia szybkich stron internetowych.
+
+Starlight jest rozwiązaniem opartym na Astro, przeznaczonym do tworzenia dokumentacji technicznej.
+
+Najważniejsze zalety:
+- obsługa Markdown i MDX,
+- automatyczna nawigacja,
+- wbudowana wyszukiwarka,
+- spis treści,
+- obsługa wielu języków,
+- możliwość rozbudowy o własne komponenty.
+
+W tym projekcie Astro i Starlight są wykorzystywane do stworzenia bazy wiedzy technicznej.
+
+## 8. Narzędzia do publikowania stron
+
+Po zakończeniu pracy nad projektem można opublikować go w internecie.
+
+| Platforma | Zastosowanie |
+|---|---|
+| Cloudflare Pages | Publikowanie stron statycznych i projektów Jamstack |
+| GitHub Pages | Hosting stron powiązanych z repozytoriami GitHub |
+| Netlify | Hosting i automatyzacja wdrożeń |
+| Vercel | Publikowanie aplikacji internetowych |
+
+Platformy hostingowe mogą automatycznie pobierać zmiany z repozytorium i ponownie budować stronę.
+
+## 9. Testowanie i kontrola jakości
+
+Przed publikacją strony warto sprawdzić jej poprawność.
+
+Przydatne narzędzia:
+- Lighthouse – ocena wydajności, dostępności i SEO.
+- W3C Nu HTML Checker – sprawdzanie poprawności HTML.
+- DevTools – analiza błędów i działania strony.
+- Responsively App – sprawdzanie wyglądu strony na różnych rozmiarach ekranów.
+
+## 10. Przykładowy proces pracy
+
+Typowy proces tworzenia strony może wyglądać następująco:
+
+1. Utworzenie projektu w Astro.
+2. Edycja plików w Visual Studio Code.
+3. Instalacja potrzebnych zależności przez npm.
+4. Testowanie strony lokalnie.
+5. Zapisywanie zmian w Git.
+6. Wysyłanie kodu do GitHub.
+7. Publikacja strony na Cloudflare Pages.
+8. Sprawdzenie działania opublikowanej strony.
+
+## 11. Podsumowanie
+
+Narzędzia programistyczne wspierają każdy etap tworzenia oprogramowania. Odpowiedni edytor kodu, system kontroli wersji, środowisko uruchomieniowe i platforma hostingowa ułatwiają pracę oraz pomagają utrzymać wysoką jakość projektu.
