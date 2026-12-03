@@ -16,6 +16,10 @@ Dzięki Git można:
 - tworzyć niezależne gałęzie rozwoju,
 - współpracować z innymi programistami.
 
+:::note[Warto wiedzieć]
+Git zapisuje historię zmian lokalnie na komputerze. Do współpracy i udostępniania projektu online można wykorzystać platformy takie jak GitHub.
+:::
+
 ## 2. Repozytorium
 
 Repozytorium to miejsce, w którym Git przechowuje historię zmian projektu.
@@ -27,18 +31,22 @@ Wyróżniamy dwa podstawowe rodzaje repozytoriów:
 | Lokalne | Znajduje się na komputerze użytkownika |
 | Zdalne | Jest przechowywane na serwerze, np. GitHub |
 
+:::tip[Dobra praktyka]
+Regularnie wysyłaj zmiany do zdalnego repozytorium, aby zachować aktualną kopię projektu online.
+:::
+
 ## 3. Instalacja i konfiguracja
 
 Po zainstalowaniu Git warto ustawić nazwę użytkownika i adres e-mail.
 
-```bash
+```bash title="konfiguracja-git.sh"
 git config --global user.name "Jan Kowalski"
 git config --global user.email "jan@example.com"
 ```
 
 Konfigurację można sprawdzić poleceniem:
 
-```bash
+```bash title="sprawdzanie-konfiguracji.sh"
 git config --list
 ```
 
@@ -56,6 +64,10 @@ git config --list
 | `git push` | Wysyła commity do repozytorium zdalnego |
 | `git clone` | Kopiuje zdalne repozytorium |
 
+:::note[Przydatna informacja]
+Polecenie `git status` warto wykonywać regularnie. Dzięki temu można sprawdzić, które pliki zostały zmienione i czy są przygotowane do zapisania.
+:::
+
 ## 5. Cykl zapisywania zmian
 
 Typowy proces pracy z Git składa się z trzech etapów:
@@ -66,7 +78,7 @@ Typowy proces pracy z Git składa się z trzech etapów:
 
 Przykład:
 
-```bash
+```bash title="zapisywanie-zmian.sh"
 git status
 git add .
 git commit -m "Dodanie dokumentacji HTML i CSS"
@@ -74,13 +86,17 @@ git commit -m "Dodanie dokumentacji HTML i CSS"
 
 Commit to zapis określonego zestawu zmian. Warto nadawać mu krótkie, konkretne komunikaty.
 
+:::tip[Dobra praktyka]
+Twórz osobne commity dla logicznych etapów pracy. Dzięki temu historia projektu będzie czytelniejsza i łatwiejsza do przeanalizowania.
+:::
+
 ## 6. Gałęzie (branches)
 
 Gałęzie pozwalają rozwijać różne funkcjonalności niezależnie od głównej wersji projektu.
 
 Najważniejsze polecenia:
 
-```bash
+```bash title="obsluga-galezi.sh"
 # Wyświetlenie gałęzi
 git branch
 
@@ -96,13 +112,17 @@ git switch -c nowa-funkcja
 
 Po zakończeniu pracy zmiany można połączyć z główną gałęzią za pomocą `git merge`.
 
+:::note[Przykład zastosowania]
+Nową gałąź można utworzyć podczas pracy nad nową funkcją, aby nie zmieniać bezpośrednio głównej wersji projektu.
+:::
+
 ## 7. Repozytorium GitHub
 
 GitHub to platforma umożliwiająca przechowywanie repozytoriów Git online.
 
 Przykładowe połączenie lokalnego repozytorium z GitHub:
 
-```bash
+```bash title="polaczenie-z-github.sh"
 git remote add origin https://github.com/uzytkownik/projekt.git
 git branch -M main
 git push -u origin main
@@ -110,13 +130,17 @@ git push -u origin main
 
 Adres należy zastąpić adresem własnego repozytorium.
 
+:::tip[Warto zapamiętać]
+`git push` wysyła zapisane commity do repozytorium zdalnego. Samo wykonanie `git add` nie wysyła plików na GitHub.
+:::
+
 ## 8. Plik .gitignore
 
 Plik `.gitignore` określa, które pliki i katalogi nie powinny być dodawane do repozytorium.
 
 Przykład dla projektu Node.js i Astro:
 
-```gitignore
+```gitignore title=".gitignore"
 node_modules/
 dist/
 .astro/
@@ -126,7 +150,9 @@ dist/
 .DS_Store
 ```
 
-Nie należy umieszczać w publicznym repozytorium haseł, tokenów ani kluczy API.
+:::caution[Bezpieczeństwo]
+Nie należy umieszczać w publicznym repozytorium haseł, tokenów ani kluczy API. Plik `.gitignore` pomaga wykluczyć pliki zawierające poufne dane, ale nie usuwa ich z historii repozytorium, jeśli zostały już wcześniej zapisane.
+:::
 
 ## 9. Dobre praktyki
 
@@ -136,6 +162,10 @@ Nie należy umieszczać w publicznym repozytorium haseł, tokenów ani kluczy AP
 - Nie zapisuj poufnych danych w repozytorium.
 - Używaj gałęzi do rozwijania większych funkcjonalności.
 - Przed wysłaniem zmian sprawdzaj `git status`.
+
+:::tip[Przed wysłaniem zmian]
+Wykonaj `git status`, aby sprawdzić stan plików, a następnie upewnij się, że commit zawiera tylko zamierzone zmiany.
+:::
 
 ## 10. Podsumowanie
 
